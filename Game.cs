@@ -75,6 +75,12 @@ public class Game
         for (int i = 0; i < Monsters.Length; i++)
         {
             Monster monster = Monsters[i];
+
+if (!monster.IsAlive)
+    continue;
+
+if (!IsNextToPlayer(monster))
+    continue;
             if (!IsNextToPlayer(monster))
                 continue;
 
